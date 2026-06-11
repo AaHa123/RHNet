@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+conda-meta/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Training and evaluation outputs
+experiments/
+tb_logger/
+wandb/
+results/
+eval_results/
+vis_results/
+*.log
+
+# Datasets should be downloaded separately.
+data/
+
